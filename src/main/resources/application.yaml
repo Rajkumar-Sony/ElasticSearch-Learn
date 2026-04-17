@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: ElasticSearch-Learn
+
+register:
+  elasticsearch:
+    user: elastic
+    password: 9AJk61h8
